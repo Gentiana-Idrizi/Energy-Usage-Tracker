@@ -1,0 +1,14 @@
+.page-header {
+  h1 {
+    letter-spacing: -0.02em;
+  }
+}
+
+.device-filter {
+  min-width: 15rem;
+
+  @include media-breakpoint-down(md) {
+    min-width: 0;
+    width: 100%;
+  }
+}

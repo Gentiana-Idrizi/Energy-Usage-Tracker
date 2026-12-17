@@ -1,0 +1,10 @@
+[project]
+name = "energy-usage-tracker-api"
+version = "1.0.0"
+description = "REST API for tracking energy consumption"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+filterwarnings = ["ignore:Using `httpx` with `starlette.testclient`"]

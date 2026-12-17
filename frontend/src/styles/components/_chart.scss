@@ -1,0 +1,11 @@
+.chart-wrapper {
+  height: 320px;
+
+  @include media-breakpoint-down(lg) {
+    height: 280px;
+  }
+
+  @include media-breakpoint-down(sm) {
+    height: 230px;
+  }
+}

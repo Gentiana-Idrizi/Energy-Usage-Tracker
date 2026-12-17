@@ -1,0 +1,13 @@
+.empty-state {
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: $text-muted;
+  padding: 2.5rem 1rem;
+
+  i {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    color: $gray-400;
+  }
+}

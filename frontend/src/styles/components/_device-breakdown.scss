@@ -1,0 +1,8 @@
+.device-row + .device-row {
+  margin-top: 1.1rem;
+}
+
+.device-row .progress {
+  height: 0.5rem;
+  background: $gray-100;
+}

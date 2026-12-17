@@ -1,0 +1,25 @@
+.app-navbar {
+  background: linear-gradient(90deg, $navy, $navy-light);
+  padding: 0.85rem 0;
+
+  .navbar-brand {
+    color: #fff;
+    font-size: 1.1rem;
+    letter-spacing: -0.01em;
+  }
+
+  .navbar-text {
+    color: rgba(255, 255, 255, 0.6);
+  }
+}
+
+.brand-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 0.6rem;
+  background: $warning;
+  color: $navy;
+  font-size: 1.1rem;
+}
